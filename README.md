@@ -8,12 +8,12 @@ This is a project template for a greenfield Java project. It's named after the J
 ### For End Users
 
 1. Ensure you have **Java 17** on your computer
-2. Download the latest `jackson.jar` from the [releases page](https://github.com/jyx0615/ip/releases)
+2. Download the latest `jackson.jar` from the [releases page](https://github.com/jyx0615/cs2113-personal-project/releases)
 3. Copy the file to the folder you want to use as the home folder for Jackson
 4. Open a command terminal, navigate to the folder containing the jar file
 5. Run the application using: `java -jar jackson.jar`
 6. Type commands and press Enter to execute them (e.g., `help` for available commands)
-7. Refer to the [User Guide](https://jyx0615.github.io/ip/) for detailed usage instructions
+7. Refer to the [User Guide](https://jyx0615.github.io/cs2113-personal-project/) for detailed usage instructions
 
 
 ## Setting up in Intellij
