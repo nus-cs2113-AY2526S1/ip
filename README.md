@@ -1,26 +1,164 @@
-# Duke project template
+# Amadeus Chatbot User Guide  
+  
+![Product screenshot](docs/image_amadeus.png)  
+  
+Welcome to **Amadeus**, your friendly command-line task manager chatbot!    
+Amadeus helps you manage your todos, deadlines, and events, all through a simple text interface.    
+It also has fun modes like Echo and D-mail to experiment with messages.  
+  
+---  
+  
+## Getting Started  
+  
+1. Run the program:  
+java -jar ip.jar  
+2. Amadeus will greet you and show the available modes:  
+- Echo  
+- D-mail  
+- List  
+  
+3. Type the name of the mode you want to use and press Enter.  
+  
+---  
+  
+## Features  
+  
+### 1. Echo Mode  
+Echo mode repeats whatever you type until you type `Esc`.    
+  
+**Usage:**    
+Echo    
+  
+**Example:**    
+Hello    
+You just said: Hello    
+Esc    
+System shutting down...    
+  
+---  
+  
+### 2. D-mail Mode  
+D-mail mode sends messages to the past (in the program's story!). Exit with `El Psy Kongroo`.  
+(It is the same as the echo mode with some personalisation)  
+**Usage:**    
+D-mail    
+**Example:**    
+Hello past!    
+📧 Message received in world line 1.130205%: Hello past!    
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+El Psy Kongroo    
+System shutting down...    
+  
+---  
+  
+### 3. List Mode  
+List mode lets you manage your tasks: add, mark, unmark, delete, and find.  
+  
+**Usage:**    
+List    
+    
+---    
+  
+### 4. Add a Todo    
+Add a simple task to your list.  
+  
+**Usage:**  
+todo <description>  
+**Example:**  
+todo read book  
+  
+---  
+  
+### 5. Add a Deadline  
+Add a task with a due date.  
+  
+**Usage:**  
+deadline <description> /by <yyyy-MM-dd HHmm>  
+**Example:**  
+deadline submit report /by 2025-10-05 2359  
 
-## Setting up in Intellij
+---
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+### 6. Add an Event  
+Add a task with a start and end time.  
+  
+**Usage:**  
+event <description> /from <yyyy-MM-dd HHmm> /to <yyyy-MM-dd HHmm>  
+**Example:**  
+event project meeting /from 2025-10-05 1400 /to 2025-10-05 1600  
+  
+---  
+  
+### 7. List All Tasks  
+See all your current tasks.  
+   
+**Usage:**  
+list  
+**Example Output:**  
+1.[T][ ] read book  
+2.[D][ ] submit report (by: Oct 5 2025 23:59)  
+  
+---  
+  
+### 8. Mark a Task as Done  
+Mark a task as completed.  
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
-
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+**Usage:**  
+mark <task number>  
+**Example:**  
+mark 2  
+  
+---  
+  
+### 9. Unmark a Task  
+Mark a task as not done.  
+  
+**Usage:**  
+unmark <task number>  
+**Example:**  
+unmark 2  
+  
+---  
+  
+### 10. Delete a Task  
+Remove a task from your list.  
+  
+**Usage:**  
+delete <task number>  
+**Example:**  
+delete 1  
+  
+---  
+  
+### 11. Find Tasks by Keyword  
+Search for tasks containing a specific word.  
+  
+**Usage:**  
+find <keyword>  
+**Example:**  
+find report  
+  
+---  
+  
+### 12. Exit Amadeus  
+Say goodbye to Amadeus and close the program.  
+  
+**Usage:**  
+Disconnect  
+**Example Output:**  
+System shutting down... awaiting next transmission.  
+El Psy Kongroo.  
+  
+---  
+  
+## Notes  
+  
+- Dates and times must be entered in the format `yyyy-MM-dd HHmm`.    
+- Task numbers refer to the number shown in the `list` command.    
+- Your tasks are automatically saved between sessions in the file path given at startup (default: `./data/amadeus.txt`).    
+- Always type commands exactly as shown (case-insensitive for commands like `mark`, `unmark`, `todo`, etc.).    
+- Modes Echo and D-mail are fun experimentation modes but you can always return to List mode to manage tasks.  
+  
+---  
+  
+Enjoy using **Amadeus** to organize your tasks and explore time-message fun!  

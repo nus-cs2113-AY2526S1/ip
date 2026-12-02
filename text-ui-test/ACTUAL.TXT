@@ -1,0 +1,78 @@
+Hello from
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║  █████╗ ███╗   ███╗ █████╗ ██████╗ ███████╗██╗   ██╗███████╗ ║
+║ ██╔══██╗████╗ ████║██╔══██╗██╔══██╗██╔════╝██║   ██║██╔════╝ ║
+║ ███████║██╔████╔██║███████║██║  ██║█████╗  ██║   ██║███████╗ ║
+║ ██╔══██║██║╚██╔╝██║██╔══██║██║  ██║██╔══╝  ██║   ██║╚════██║ ║
+║ ██║  ██║██║ ╚═╝ ██║██║  ██║██████╔╝███████╗╚██████╔╝███████║ ║
+║ ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝  ╚═╝╚═════╝ ╚══════╝ ╚═════╝ ╚══════╝ ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+────────────────────────────────────────────────────────────────
+👋 Greetings. I am Amadeus, your cognitive assistant.
+I monitor divergences in world lines… and sometimes your mistakes.
+What knowledge do you seek today?
+
+Here are the different mode : 1. Echo
+                              2. D-mail
+                              3. List
+Write the name of the command you wish use : 
+The Mad Scientist chose the option Echo
+Echo mode activated. Type 'Esc' to exit.
+────────────────────────────────────────────────────────────────
+You just said : Hello World
+────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────
+System shutting down... awaiting next transmission.
+El Psy Kongroo.
+────────────────────────────────────────────────────────────────
+
+The Mad Scientist chose to send a D-mail
+D-mail mode activated. Type 'El Psy Kongroo' to exit.
+────────────────────────────────────────────────────────────────
+📱 D-mail is sending to the past ...
+⚡ Time transmission in progress ...
+📧 Message received in world line 1.130205%: This is a secret message
+────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────
+The SERN is spying us we need to disconnect ...
+⚠️ Your position has been compromised. flee immediately.
+El Psy Kongroo.
+World line shift imminent.
+────────────────────────────────────────────────────────────────
+
+List mode activated. Type 'Bye' to exit.
+____________________________________________________________
+Got it. I've added this task:
+  [T][ ] finish homework
+Now you have 1 tasks in the list.
+____________________________________________________________
+____________________________________________________________
+Got it. I've added this task:
+  [D][ ] project (by: Monday)
+Now you have 2 tasks in the list.
+____________________________________________________________
+____________________________________________________________
+Got it. I've added this task:
+  [E][ ] party (from: 6pm to: 9pm)
+Now you have 3 tasks in the list.
+____________________________________________________________
+1. [T][ ] finish homework
+2. [D][ ] project (by: Monday)
+3. [E][ ] party (from: 6pm to: 9pm)
+────────────────────────────────────────────────────────────────
+Nice! I've marked this task as done:
+  [T][X] finish homework
+────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────────────
+OK, I've marked this task as not done yet:
+  [T][ ] finish homework
+────────────────────────────────────────────────────────────────
+The list printing is finished
+
+────────────────────────────────────────────────────────────────
+System shutting down... awaiting next transmission.
+El Psy Kongroo.
+────────────────────────────────────────────────────────────────
